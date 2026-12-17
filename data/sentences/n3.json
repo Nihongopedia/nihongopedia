@@ -1,0 +1,982 @@
+[
+  {
+    "id": "n3-01",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "佐藤さん、来週の会議の報告書、金曜日の夕方までに出せばいいですよね。",
+        "furigana": "さとうさん、らいしゅうのかいぎのほうこくしょ、きんようびのゆうがたまでにだせばいいですよね。",
+        "romaji": "Satou-san, raishuu no kaigi no houkokusho, kinyoubi no yuugata made ni daseba ii desu yo ne.",
+        "meaningId": "Pak Sato, laporan untuk rapat minggu depan cukup dikumpulkan paling lambat Jumat sore, kan?",
+        "audioUrl": "/audio/listening/n3-01-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "あ、さっき部長から連絡があって、月曜日の朝に役員会議が入ったので一日早くなったんです。",
+        "furigana": "あ、さっきぶちょうかられんらくがあって、げつようびのあさにやくいんかいぎがはいったのでいちにちはやくなったんです。",
+        "romaji": "A, sakki buchou kara renraku ga atte, getsuyoubi no asa ni yakuin kaigi ga haitta node ichinichi hayaku natta n desu.",
+        "meaningId": "Oh, barusan ada kabar dari kepala bagian, karena ada rapat direksi Senin pagi, tenggatnya maju satu hari.",
+        "audioUrl": "/audio/listening/n3-01-1.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "そうなんですか。分かりました、今夜中に下書きを終わらせておきます。",
+        "furigana": "そうなんですか。わかりました、こんやじゅうにしたがきをおわらせておきます。",
+        "romaji": "Sou nan desu ka. Wakarimashita, konyajuu ni shitagaki wo owarasete okimasu.",
+        "meaningId": "Begitu ya. Baik, saya akan menyelesaikan drafnya malam ini juga.",
+        "audioUrl": "/audio/listening/n3-01-2.mp3"
+      }
+    ],
+    "questionText": "報告書はいつまでに提出しなければなりませんか。",
+    "questionFurigana": "ほうこくしょはいつまでにていしゅつしなければなりませんか。",
+    "questionRomaji": "Houkokusho wa itsu made ni teishutsu shinakereba narimasen ka?",
+    "questionMeaningId": "Paling lambat kapan laporan harus diserahkan?",
+    "options": [
+      "水曜日の夕方",
+      "木曜日の夕方",
+      "金曜日の夕方",
+      "月曜日の朝"
+    ],
+    "optionReadings": [
+      { "furigana": "すいようびのゆうがた", "romaji": "suiyoubi no yuugata" },
+      { "furigana": "もくようびのゆうがた", "romaji": "mokuyoubi no yuugata" },
+      { "furigana": "きんようびのゆうがた", "romaji": "kinyoubi no yuugata" },
+      { "furigana": "げつようびのあさ", "romaji": "getsuyoubi no asa" }
+    ],
+    "answerIndex": 1,
+    "explanationId": "Semula tenggatnya Jumat sore, lalu maju satu hari ('一日早くなった') karena ada rapat Senin pagi, sehingga menjadi Kamis sore.",
+    "questionAudioUrl": "/audio/listening/n3-01-q.mp3"
+  },
+  {
+    "id": "n3-02",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "新入社員の歓迎会、駅前の居酒屋にしようかと思っているんだけど、どうかな。",
+        "furigana": "しんにゅうしゃいんのかんげいかい、えきまえのいざかやにしようかとおもっているんだけど、どうかな。",
+        "romaji": "Shinnyuu shain no kangeikai, ekimae no izakaya ni shiyou ka to omotte iru n da kedo, dou kana.",
+        "meaningId": "Untuk acara penyambutan karyawan baru, saya kepikiran di izakaya depan stasiun, bagaimana menurutmu?",
+        "audioUrl": "/audio/listening/n3-02-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "実は今度入る林さん、お酒が飲めないらしいんです。静かに話せるイタリアンのお店はどうでしょう。",
+        "furigana": "じつはこんどはいるはやしさん、おさけがのめないらしいんです。しずかにはなせるいたりあんのおみせはどうでしょう。",
+        "romaji": "Jitsu wa kondo hairu Hayashi-san, osake ga nomenai rashii n desu. Shizuka ni hanaseru Itarian no omise wa dou deshou.",
+        "meaningId": "Sebenarnya Hayashi yang baru masuk katanya tidak bisa minum alkohol. Bagaimana kalau restoran Italia yang tenang agar mudah mengobrol?",
+        "audioUrl": "/audio/listening/n3-02-1.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "なるほど、それは知らなかったよ。じゃあ、そっちを予約しておくね。",
+        "furigana": "なるほど、それはしらなかったよ。じゃあ、そっちをよやくしておくね。",
+        "romaji": "Naruhodo, sore wa shiranakatta yo. Jaa, socchi wo yoyaku shite oku ne.",
+        "meaningId": "Oh begitu, saya tidak tahu soal itu. Baiklah, saya pesan tempat di sana saja.",
+        "audioUrl": "/audio/listening/n3-02-2.mp3"
+      }
+    ],
+    "questionText": "歓迎会はどこで開くことにしましたか。",
+    "questionFurigana": "かんげいかいはどこでひらくことにしましたか。",
+    "questionRomaji": "Kangeikai wa doko de hiraku koto ni shimashita ka?",
+    "questionMeaningId": "Di mana mereka memutuskan mengadakan acara penyambutan?",
+    "options": [
+      "イタリアンのお店",
+      "駅前の居酒屋",
+      "会社の食堂",
+      "ホテルのカフェ"
+    ],
+    "optionReadings": [
+      { "furigana": "いたりあんのおみせ", "romaji": "itarian no omise" },
+      { "furigana": "えきまえのいざかや", "romaji": "ekimae no izakaya" },
+      { "furigana": "かいしゃのしょくどう", "romaji": "kaisha no shokudou" },
+      { "furigana": "ほてるのかふぇ", "romaji": "hoteru no kafe" }
+    ],
+    "answerIndex": 0,
+    "explanationId": "Pria tersebut menyetujui saran wanita ('そっちを予約しておくね') untuk memesan restoran Italia yang tenang.",
+    "questionAudioUrl": "/audio/listening/n3-02-q.mp3"
+  },
+  {
+    "id": "n3-03",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "ネットで注文した本、今日届くはずなのに、まだ来ないんです。",
+        "furigana": "ねっとでちゅうもんしたほん、きょうとどくはずなのに、まだこないんです。",
+        "romaji": "Netto de chuumon shita hon, kyou todoku hazu na noni, mada konai n desu.",
+        "meaningId": "Buku yang saya pesan daring seharusnya sampai hari ini, tapi belum datang juga.",
+        "audioUrl": "/audio/listening/n3-03-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "台風の影響で配達が遅れているみたいだよ。画面を見ると明日の午前中になっているね。",
+        "furigana": "たいふうのえいきょうではいたつがおくれているみたいだよ。がめんをみるとあしたのごぜんちゅうになっているね。",
+        "romaji": "Taifuu no eikyou de haitatsu ga okurete iru mitai da yo. Gamen wo miru to ashita no gozenchuu ni natte iru ne.",
+        "meaningId": "Sepertinya pengiriman terlambat karena pengaruh topan. Di layar tertulis besok pagi.",
+        "audioUrl": "/audio/listening/n3-03-1.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "明日の午前は大学で授業があるから、夕方以降に受け取れるように時間変更しておこう。",
+        "furigana": "あしたのごぜんはだいがくでじゅぎょうがあるから、ゆうがたいこうにうけとれるようにじかんへんこうしておこう。",
+        "romaji": "Ashita no gozen wa daigaku de jugyou ga aru kara, yuugata ikou ni uketoreru you ni jikan henkou shite okou.",
+        "meaningId": "Besok pagi saya ada kuliah di kampus, jadi saya ubah jadwal pengirimannya agar bisa diterima mulai sore hari.",
+        "audioUrl": "/audio/listening/n3-03-2.mp3"
+      }
+    ],
+    "questionText": "女の人はいつ荷物を受け取る予定ですか。",
+    "questionFurigana": "おんなのひとはいつにもつをうけとるよていですか。",
+    "questionRomaji": "Onna no hito wa itsu nimotsu wo uketoru yotei desu ka?",
+    "questionMeaningId": "Kapan wanita itu berencana menerima paketnya?",
+    "options": [
+      "今日の夜",
+      "明日の午前",
+      "明日の夕方以降",
+      "明後日の午前"
+    ],
+    "optionReadings": [
+      { "furigana": "きょうのよる", "romaji": "kyou no yoru" },
+      { "furigana": "あしたのごぜん", "romaji": "ashita no gozen" },
+      { "furigana": "あしたのゆうがたいこう", "romaji": "ashita no yuugata ikou" },
+      { "furigana": "あさってのごぜん", "romaji": "asatte no gozen" }
+    ],
+    "answerIndex": 2,
+    "explanationId": "Karena besok pagi ada kuliah, ia mengubah jadwal pengiriman menjadi '夕方以降' (besok sore ke atas).",
+    "questionAudioUrl": "/audio/listening/n3-03-q.mp3"
+  },
+  {
+    "id": "n3-04",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "すみません、借りているこの歴史の本、もう一週間延長できますか。",
+        "furigana": "すみません、かりているこのれきしのほん、もういっしゅうかんえんちょうできますか。",
+        "romaji": "Sumimasen, karite iru kono rekishi no hon, mou isshuukan enchou dekimasu ka?",
+        "meaningId": "Permisi, apakah buku sejarah yang saya pinjam ini bisa diperpanjang satu minggu lagi?",
+        "audioUrl": "/audio/listening/n3-04-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "少々お待ちください。申し訳ありませんが、次に予約が入っているため延長はできないんです。",
+        "furigana": "しょうしょうおまちください。もうしわけありませんが、つぎによやくがはいっているためえんちょうはできないんです。",
+        "romaji": "Shoushou omachi kudasai. Moushiwake arimasen ga, tsugi ni yoyaku ga haitte iru tame enchou wa dekinai n desu.",
+        "meaningId": "Mohon tunggu sebentar. Mohon maaf, karena sudah ada pemesanan berikutnya, buku ini tidak bisa diperpanjang.",
+        "audioUrl": "/audio/listening/n3-04-1.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "そうですか、仕方ないですね。では今日中に返して、また予約することにします。",
+        "furigana": "そうですか、しかたないですね。ではきょうじゅうにかえして、またよやくすることにします。",
+        "romaji": "Sou desu ka, shikata nai desu ne. Dewa kyoujuu ni kaeshite, mata yoyaku suru koto ni shimasu.",
+        "meaningId": "Begitu ya, mau bagaimana lagi. Kalau begitu saya kembalikan hari ini dan nanti saya pesan ulang.",
+        "audioUrl": "/audio/listening/n3-04-2.mp3"
+      }
+    ],
+    "questionText": "男の人はどうして本を延長できませんか。",
+    "questionFurigana": "おとこのひとはどうしてほんをえんちょうできませんか。",
+    "questionRomaji": "Otoko no hito wa doushite hon wo enchou dekimasen ka?",
+    "questionMeaningId": "Mengapa pria itu tidak bisa memperpanjang pinjaman buku?",
+    "options": [
+      "返却の期限が過ぎているから",
+      "図書館が明日から休みだから",
+      "本の一部が破れているから",
+      "他の人の予約が入っているから"
+    ],
+    "optionReadings": [
+      { "furigana": "へんきゃくのきげんがすぎているから", "romaji": "henkyaku no kigen ga sugite iru kara" },
+      { "furigana": "としょかんがあしたからやすみだから", "romaji": "toshokan ga ashita kara yasumi da kara" },
+      { "furigana": "ほんのいちぶがやぶれているから", "romaji": "hon no ichibu ga yaburete iru kara" },
+      { "furigana": "ほかのひとのよやくがはいっているから", "romaji": "hoka no hito no yoyaku ga haitte iru kara" }
+    ],
+    "answerIndex": 3,
+    "explanationId": "Petugas menjelaskan '次に予約が入っているため' (karena sudah ada reservasi dari peminjam berikutnya).",
+    "questionAudioUrl": "/audio/listening/n3-04-q.mp3"
+  },
+  {
+    "id": "n3-05",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "高橋さん、最近なんだか元気そうですね。運動でも始めたんですか。",
+        "furigana": "たかはしさん、さいきんなんだかげんきそうですね。うんどうでもはじめたんですか。",
+        "romaji": "Takahashi-san, saikin nandaka genki sou desu ne. Undou demo hajimeta n desu ka?",
+        "meaningId": "Pak Takahashi, belakangan kelihatan makin bugar ya. Apa mulai berolahraga?",
+        "audioUrl": "/audio/listening/n3-05-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "先月の健康診断の結果があまりよくなくてね。それで帰りに一駅分歩くようにしているんだ。",
+        "furigana": "せんげつのけんこうしんだんのけっかがあまりよくなくてね。それでかえりにひとえきぶんあるくようにしているんだ。",
+        "romaji": "Sengetsu no kenkou shindan no kekka ga amari yokunakute ne. Sore de kaeri ni hitoekibun aruku you ni shite iru n da.",
+        "meaningId": "Hasil pemeriksaan kesehatan bulan lalu kurang bagus. Jadi saya biasakan jalan kaki sejauh satu stasiun saat pulang.",
+        "audioUrl": "/audio/listening/n3-05-1.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "それなら無理なく続けられそうですね。私も明日から真似してみようかな。",
+        "furigana": "それならむりなくつづけられそうですね。わたしもあしたからまねしてみようかな。",
+        "romaji": "Sore nara muri naku tsuzukerare sou desu ne. Watashi mo ashita kara mane shite miyou kana.",
+        "meaningId": "Kalau begitu kelihatannya mudah dijalani rutin ya. Saya coba tiru mulai besok deh.",
+        "audioUrl": "/audio/listening/n3-05-2.mp3"
+      }
+    ],
+    "questionText": "男の人は健康のために何をしていますか。",
+    "questionFurigana": "おとこのひとはけんこうのためになにをしていますか。",
+    "questionRomaji": "Otoko no hito wa kenkou no tame ni nani wo shite imasu ka?",
+    "questionMeaningId": "Apa yang dilakukan pria itu demi kesehatannya?",
+    "options": [
+      "帰りに一駅分歩いている",
+      "毎朝公園を走っている",
+      "スポーツジムに通っている",
+      "昼ご飯の量を減らしている"
+    ],
+    "optionReadings": [
+      { "furigana": "かえりにひとえきぶんあるいている", "romaji": "kaeri ni hitoekibun aruite iru" },
+      { "furigana": "まいあさこうえんをはしっている", "romaji": "maiasa kouen wo hashitte iru" },
+      { "furigana": "すぽーつじむにかよっている", "romaji": "supootsu jimu ni kayotte iru" },
+      { "furigana": "ひるごはんのりょうをへらしている", "romaji": "hirugohan no ryou wo herashite iru" }
+    ],
+    "answerIndex": 0,
+    "explanationId": "Ia membiasakan berjalan kaki sejauh satu stasiun setiap pulang kerja ('帰りに一駅分歩くようにしている').",
+    "questionAudioUrl": "/audio/listening/n3-05-q.mp3"
+  },
+  {
+    "id": "n3-06",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "二時からの勉強会の準備、もう終わりましたか。",
+        "furigana": "にじからのべんきょうかいのじゅんび、もうおわりましたか。",
+        "romaji": "Niji kara no benkyoukai no junbi, mou owarimashita ka?",
+        "meaningId": "Apakah persiapan kelas belajar jam dua sudah selesai?",
+        "audioUrl": "/audio/listening/n3-06-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "資料の印刷もプロジェクターの確認も終わったんですが、マイクの電池が切れていたんです。今から買いに行ってきます。",
+        "furigana": "しりょうのいんさつもぷろじぇくたーのかくにんもおわったんですが、まいくのでんちがきれていたんです。いまからかいにいってきます。",
+        "romaji": "Shiryou no insatsu mo purojekutaa no kakunin mo owatta n desu ga, maiku no denchi ga kirete ita n desu. Ima kara kai ni itte kimasu.",
+        "meaningId": "Cetak materi dan cek proyektor sudah beres, tapi baterai mikrofonnya habis. Saya pergi beli sekarang.",
+        "audioUrl": "/audio/listening/n3-06-1.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "ありがとうございます。その間に僕がパソコンのスライドを確認しておきますね。",
+        "furigana": "ありがとうございます。そのあいだにぼくがぱそこんのすらいどをかくにんしておきますね。",
+        "romaji": "Arigatou gozaimasu. Sono aida ni boku ga pasokon no suraido wo kakunin shite okimasu ne.",
+        "meaningId": "Terima kasih. Sementara itu saya akan mengecek slide di laptop.",
+        "audioUrl": "/audio/listening/n3-06-2.mp3"
+      }
+    ],
+    "questionText": "女の人はこれから何をしますか。",
+    "questionFurigana": "おんなのひとはこれからなにをしますか。",
+    "questionRomaji": "Onna no hito wa korekara nani wo shimasu ka?",
+    "questionMeaningId": "Apa yang akan dilakukan wanita itu sekarang?",
+    "options": [
+      "資料を印刷する",
+      "マイクの電池を買いに行く",
+      "スライドを確認する",
+      "プロジェクターを運ぶ"
+    ],
+    "optionReadings": [
+      { "furigana": "しりょうをいんさつする", "romaji": "shiryou wo insatsu suru" },
+      { "furigana": "まいくのでんちをかいにいく", "romaji": "maiku no denchi wo kai ni iku" },
+      { "furigana": "すらいどをかくにんする", "romaji": "suraido wo kakunin suru" },
+      { "furigana": "ぷろじぇくたーをはこぶ", "romaji": "purojekutaa wo hakobu" }
+    ],
+    "answerIndex": 1,
+    "explanationId": "Materi dan proyektor sudah selesai, sedangkan wanita itu akan pergi membeli baterai mikrofon ('今から買いに行ってきます').",
+    "questionAudioUrl": "/audio/listening/n3-06-q.mp3"
+  },
+  {
+    "id": "n3-07",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "土曜日のハイキング、天気予報だと午前中から雨が降るらしいよ。",
+        "furigana": "どようびのはいきんぐ、てんきよほうだとごぜんちゅうからあめがふるらしいよ。",
+        "romaji": "Doyoubi no haikingu, tenki yohou da to gozenchuu kara ame ga furu rashii yo.",
+        "meaningId": "Untuk pendakian hari Sabtu, menurut prakiraan cuaca katanya bakal hujan sejak pagi.",
+        "audioUrl": "/audio/listening/n3-07-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "雨が降ると山道が滑りやすくて危ないからね。代わりに駅近くの美術館に行かない？",
+        "furigana": "あめがふるとやまみちがすべりやすくてあぶないからね。かわりにえきちかくのびじゅつかんにいかない？",
+        "romaji": "Ame ga furu to yamamichi ga suberiyasukute abunai kara ne. Kawari ni eki chikaku no bijutsukan ni ikanai?",
+        "meaningId": "Kalau hujan, jalur gunung jadi licin dan berbahaya. Sebagai gantinya, mau ke museum seni dekat stasiun?",
+        "audioUrl": "/audio/listening/n3-07-1.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "いいね、ちょうど見たい展示があったんだ。じゃあ十時に駅の改札で待ち合わせしよう。",
+        "furigana": "いいね、ちょうどみたいてんじがあったんだ。じゃあじゅうじにえきのかいさつでまちあわせしよう。",
+        "romaji": "Ii ne, choudo mitai tenji ga atta n da. Jaa juuji ni eki no kaisatsu de machiawase shiyou.",
+        "meaningId": "Bagus tuh, kebetulan ada pameran yang ingin kulihat. Kalau begitu kita ketemu jam sepuluh di gerbang tiket stasiun.",
+        "audioUrl": "/audio/listening/n3-07-2.mp3"
+      }
+    ],
+    "questionText": "二人は土曜日にどこへ行きますか。",
+    "questionFurigana": "ふたりはどようびにどこへいきますか。",
+    "questionRomaji": "Futari wa doyoubi ni doko e ikimasu ka?",
+    "questionMeaningId": "Ke mana mereka berdua akan pergi pada hari Sabtu?",
+    "options": [
+      "山",
+      "映画館",
+      "美術館",
+      "植物園"
+    ],
+    "optionReadings": [
+      { "furigana": "やま", "romaji": "yama" },
+      { "furigana": "えいがかん", "romaji": "eigakan" },
+      { "furigana": "びじゅつかん", "romaji": "bijutsukan" },
+      { "furigana": "しょくぶつえん", "romaji": "shokubutsuen" }
+    ],
+    "answerIndex": 2,
+    "explanationId": "Karena hujan membuat jalur gunung licin, mereka mengubah rencana untuk pergi ke museum seni ('美術館').",
+    "questionAudioUrl": "/audio/listening/n3-07-q.mp3"
+  },
+  {
+    "id": "n3-08",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "引っ越し先のアパート、もう決まったんですか。",
+        "furigana": "ひっこしさきのあぱーと、もうきまったんですか。",
+        "romaji": "Hikkoshisaki no apaato, mou kimatta n desu ka?",
+        "meaningId": "Apakah apartemen tujuan pindahan sudah diputuskan?",
+        "audioUrl": "/audio/listening/n3-08-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "ええ、三つ見たんですが、駅に一番近いところは車の音がうるさくて、新しい部屋は家賃が高すぎたんです。",
+        "furigana": "ええ、みっつみたんですが、えきにいちばんちかいところはくるまのおとがうるさくて、あたらしいへやはやちんがたかすぎたんです。",
+        "romaji": "Ee, mittsu mita n desu ga, eki ni ichiban chikai tokoro wa kuruma no oto ga urusakute, atarashii heya wa yachin ga takasugita n desu.",
+        "meaningId": "Ya, saya melihat tiga tempat. Yang paling dekat stasiun bising suara mobil, sedangkan kamar baru sewanya terlalu mahal.",
+        "audioUrl": "/audio/listening/n3-08-1.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "じゃあ、三つ目の少し古いけれど日当たりのいい部屋にしたんですね。",
+        "furigana": "じゃあ、みっつめのすこしふるいけれどひあたりのいいへやにしたんですね。",
+        "romaji": "Jaa, mittsume no sukoshi furui keredo hiatari no ii heya ni shita n desu ne.",
+        "meaningId": "Jadi akhirnya memilih kamar ketiga yang agak tua tapi pencahayaan mataharinya bagus ya.",
+        "audioUrl": "/audio/listening/n3-08-2.mp3"
+      }
+    ],
+    "questionText": "女の人はどの部屋を選びましたか。",
+    "questionFurigana": "おんなのひとはどのへやをえらびましたか。",
+    "questionRomaji": "Onna no hito wa dono heya wo erabimashita ka?",
+    "questionMeaningId": "Kamar mana yang dipilih wanita itu?",
+    "options": [
+      "駅に一番近い部屋",
+      "建物が一番新しい部屋",
+      "家賃が一番高い部屋",
+      "少し古いが日当たりがいい部屋"
+    ],
+    "optionReadings": [
+      { "furigana": "えきにいちばんちかいへや", "romaji": "eki ni ichiban chikai heya" },
+      { "furigana": "たてものがいちばんあたらしいへや", "romaji": "tatemono ga ichiban atarashii heya" },
+      { "furigana": "やちんがいちばんたかいへや", "romaji": "yachin ga ichiban takai heya" },
+      { "furigana": "すこしふるいがひあたりがいいへや", "romaji": "sukoshi furui ga hiatari ga ii heya" }
+    ],
+    "answerIndex": 3,
+    "explanationId": "Dua pilihan awal ditolak karena bising dan terlalu mahal, sehingga ia memilih kamar ketiga yang sedikit tua tetapi terang oleh sinar matahari.",
+    "questionAudioUrl": "/audio/listening/n3-08-q.mp3"
+  },
+  {
+    "id": "n3-09",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "ごめん、今週の日曜日にいとこの結婚式が入ってしまって、カフェのシフト代わってもらえないかな。",
+        "furigana": "ごめん、こんしゅうのにちようびにいとこのけっこんしきがはいってしまって、かふぇのしふとかわってもらえないかな。",
+        "romaji": "Gomen, konshuu no nichiyoubi ni itoko no kekkonshiki ga haitte shimatte, kafe no shifuto kawatte moraenai kana.",
+        "meaningId": "Maaf, hari Minggu ini tiba-tiba ada pernikahan sepupuku, bisa tolong gantikan shift kafe?",
+        "audioUrl": "/audio/listening/n3-09-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "月曜日に試験があるから夕方は無理なんだけど、日曜日の午前だけなら入れるよ。",
+        "furigana": "げつようびにしけんがあるからゆうがたはむりなんだけど、にちようびのごぜんだけならはいれるよ。",
+        "romaji": "Getsuyoubi ni shiken ga aru kara yuugata wa muri nan da kedo, nichiyoubi no gozen dake nara haireru yo.",
+        "meaningId": "Hari Senin aku ada ujian jadi sore tidak bisa, tapi kalau Minggu pagi saja aku bisa masuk.",
+        "audioUrl": "/audio/listening/n3-09-1.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "本当に助かるよ。夕方の分は田中くんに頼んでみるね。",
+        "furigana": "ほんとうにたすかるよ。ゆうがたのぶんはたなかくんにたのんでみるね。",
+        "romaji": "Hontou ni tasukaru yo. Yuugata no bun wa Tanaka-kun ni tanonde miru ne.",
+        "meaningId": "Sangat terbantu! Untuk bagian sore nanti aku coba minta tolong Tanaka.",
+        "audioUrl": "/audio/listening/n3-09-2.mp3"
+      }
+    ],
+    "questionText": "女の人はいつアルバイトに入りますか。",
+    "questionFurigana": "おんなのひとはいつあるばいとにはいりますか。",
+    "questionRomaji": "Onna no hito wa itsu arubaito ni hairimasu ka?",
+    "questionMeaningId": "Kapan wanita itu akan masuk kerja paruh waktu?",
+    "options": [
+      "日曜日の午前",
+      "日曜日の夕方",
+      "月曜日の午前",
+      "月曜日の夕方"
+    ],
+    "optionReadings": [
+      { "furigana": "にちようびのごぜん", "romaji": "nichiyoubi no gozen" },
+      { "furigana": "にちようびのゆうがた", "romaji": "nichiyoubi no yuugata" },
+      { "furigana": "げつようびのごぜん", "romaji": "getsuyoubi no gozen" },
+      { "furigana": "げつようびのゆうがた", "romaji": "getsuyoubi no yuugata" }
+    ],
+    "answerIndex": 0,
+    "explanationId": "Wanita tersebut mengatakan hanya bisa mengisi shift Minggu pagi ('日曜日の午前だけなら入れるよ').",
+    "questionAudioUrl": "/audio/listening/n3-09-q.mp3"
+  },
+  {
+    "id": "n3-10",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "すみません、さっきの快速電車に傘を忘れてしまったみたいなんです。",
+        "furigana": "すみません、さっきのかいそくでんしゃにかさをわすれてしまったみたいなんです。",
+        "romaji": "Sumimasen, sakki no kaisoku densha ni kasa wo wasurete shimatta mitai nan desu.",
+        "meaningId": "Permisi, sepertinya saya kelupaan payung di kereta cepat tadi.",
+        "audioUrl": "/audio/listening/n3-10-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "どのような傘でしょうか。色や特徴を教えていただけますか。",
+        "furigana": "どのようなかさでしょうか。いろやとくちょうをおしえていただけますか。",
+        "romaji": "Dono you na kasa deshou ka. Iro ya tokuchou wo oshiete itadakemasu ka?",
+        "meaningId": "Seperti apa payungnya? Bisakah sebutkan warna dan ciri-cirinya?",
+        "audioUrl": "/audio/listening/n3-10-1.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "紺色の折りたたみ傘で、持ち手のところに白いリボンが付いています。",
+        "furigana": "こんいろのおりたたみがさで、もちてのところにしろいりぼんがついています。",
+        "romaji": "Koniro no oritatamigasa de, mochite no tokoro ni shiroi ribon ga tsuite imasu.",
+        "meaningId": "Payung lipat warna biru tua, dan di bagian pegangannya ada pita putih.",
+        "audioUrl": "/audio/listening/n3-10-2.mp3"
+      }
+    ],
+    "questionText": "女の人が忘れた傘はどれですか。",
+    "questionFurigana": "おんなのひとがわすれたかさはどれですか。",
+    "questionRomaji": "Onna no hito ga wasureta kasa wa dore desu ka?",
+    "questionMeaningId": "Payung mana yang tertinggal oleh wanita itu?",
+    "options": [
+      "黒い長い傘",
+      "紺色の折りたたみ傘",
+      "白い折りたたみ傘",
+      "赤いビニール傘"
+    ],
+    "optionReadings": [
+      { "furigana": "くろいながいかさ", "romaji": "kuroi nagai kasa" },
+      { "furigana": "こんいろのおりたたみがさ", "romaji": "koniro no oritatamigasa" },
+      { "furigana": "しろいおりたたみがさ", "romaji": "shiroi oritatamigasa" },
+      { "furigana": "あかいびにーるがさ", "romaji": "akai biniirugasa" }
+    ],
+    "answerIndex": 1,
+    "explanationId": "Ia menjelaskan bahwa payungnya adalah payung lipat berwarna biru tua ('紺色の折りたたみ傘') dengan pita putih di pegangannya.",
+    "questionAudioUrl": "/audio/listening/n3-10-q.mp3"
+  },
+  {
+    "id": "n3-11",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "わあ、おいしそうなお弁当だね。自分で作ったの？",
+        "furigana": "わあ、おいしそうなおべんとうだね。じぶんでつくったの？",
+        "romaji": "Waa, oishisou na obentou da ne. Jibun de tsukutta no?",
+        "meaningId": "Wah, bekalnya kelihatan enak sekali. Buat sendiri?",
+        "audioUrl": "/audio/listening/n3-11-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "うん、前は毎日コンビニで買っていたんだけど、一分くらいのレシピ動画を見てから料理が楽しくなってね。",
+        "furigana": "うん、まえはまいにちこんびにでかっていたんだけど、いっぷんくらいのれしぴどうがをみてからりょうりがたのしくなってね。",
+        "romaji": "Un, mae wa mainichi konbini de katte ita n da kedo, ippun kurai no reshipi douga wo mite kara ryouri ga tanoshiku natte ne.",
+        "meaningId": "Iya, dulu aku tiap hari beli di minimarket, tapi sejak menonton video resep singkat sekitar satu menit, memasak jadi menyenangkan.",
+        "audioUrl": "/audio/listening/n3-11-1.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "すごいなあ。食費の節約にもなるし、一石二鳥だね。",
+        "furigana": "すごいなあ。しょくひのせつやくにもなるし、いっせきにちょうだね。",
+        "romaji": "Sugoi naa. Shokuhi no setsuyaku ni mo naru shi, isseki nichou da ne.",
+        "meaningId": "Hebat ya. Sekaligus hemat uang makan, sekali dayung dua pulau terlampaui.",
+        "audioUrl": "/audio/listening/n3-11-2.mp3"
+      }
+    ],
+    "questionText": "女の人が料理を始めたきっかけは何ですか。",
+    "questionFurigana": "おんなのひとがりょうりをはじめたきっかけはなんですか。",
+    "questionRomaji": "Onna no hito ga ryouri wo hajimeta kikkake wa nan desu ka?",
+    "questionMeaningId": "Apa yang menjadi pemicu wanita itu mulai memasak?",
+    "options": [
+      "料理教室に通ったこと",
+      "母に作り方を習ったこと",
+      "短いレシピ動画を見たこと",
+      "料理の本をもらったこと"
+    ],
+    "optionReadings": [
+      { "furigana": "りょうりきょうしつにかよったこと", "romaji": "ryouri kyoushitsu ni kayotta koto" },
+      { "furigana": "ははにつくりかたをならったこと", "romaji": "haha ni tsukurikata wo naratta koto" },
+      { "furigana": "みじかいれしぴどうがをみたこと", "romaji": "mijikai reshipi douga wo mita koto" },
+      { "furigana": "りょうりのほんをもらったこと", "romaji": "ryouri no hon wo moratta koto" }
+    ],
+    "answerIndex": 2,
+    "explanationId": "Ia mulai menikmati memasak sejak menonton video resep berdurasi sekitar satu menit ('一分くらいのレシピ動画を見てから').",
+    "questionAudioUrl": "/audio/listening/n3-11-q.mp3"
+  },
+  {
+    "id": "n3-12",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "来月のデザインセミナー、参加費はどうやって払えばいいですか。",
+        "furigana": "らいげつのでざいんせみなー、さんかひはどうやってはらえばいいですか。",
+        "romaji": "Raigetsu no dezain seminaa, sankahi wa dou yatte haraeba ii desu ka?",
+        "meaningId": "Untuk seminar desain bulan depan, bagaimana cara membayar biaya pendaftarannya?",
+        "audioUrl": "/audio/listening/n3-12-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "当日会場で現金払いだと三千円ですが、今週中に銀行振り込みをすると二千五百円になります。",
+        "furigana": "とうじつかいじょうでげんきんばらいだとさんぜんえんですが、こんしゅうじゅうにぎんこうふりこみをするとにせんごひゃくえんになります。",
+        "romaji": "Toujitsu kaijou de genkinbarai da to sanzen-en desu ga, konshuujuu ni ginkou furikomi wo suru to nisen gohyaku-en ni narimasu.",
+        "meaningId": "Kalau bayar tunai di lokasi hari H sebesar 3.000 yen, tapi kalau transfer bank minggu ini jadi 2.500 yen.",
+        "audioUrl": "/audio/listening/n3-12-1.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "五百円も安くなるんですね。じゃあ忘れないうちに今夜ネットで振り込みます。",
+        "furigana": "ごひゃくえんもやすくなるんですね。じゃあわすれないうちにこんやねっとでふりこみます。",
+        "romaji": "Gohyaku-en mo yasuku naru n desu ne. Jaa wasurenai uchi ni konya netto de furikomimasu.",
+        "meaningId": "Lebih murah 500 yen ya. Kalau begitu sebelum lupa saya transfer lewat internet malam ini.",
+        "audioUrl": "/audio/listening/n3-12-2.mp3"
+      }
+    ],
+    "questionText": "女の人はどうやって参加費を払いますか。",
+    "questionFurigana": "おんなのひとはどうやってさんかひをはらいますか。",
+    "questionRomaji": "Onna no hito wa dou yatte sankahi wo haraimasu ka?",
+    "questionMeaningId": "Bagaimana cara wanita itu membayar biaya seminar?",
+    "options": [
+      "当日会場で現金で払う",
+      "会場でカード払いする",
+      "コンビニで支払う",
+      "今夜ネットで振り込む"
+    ],
+    "optionReadings": [
+      { "furigana": "とうじつかいじょうでげんきんではらう", "romaji": "toujitsu kaijou de genkin de harau" },
+      { "furigana": "かいじょうでかーどばらいする", "romaji": "kaijou de kaadobarai suru" },
+      { "furigana": "こんびにでしはらう", "romaji": "konbini de shiharau" },
+      { "furigana": "こんやねっとでふりこむ", "romaji": "konya netto de furikomu" }
+    ],
+    "answerIndex": 3,
+    "explanationId": "Agar mendapat potongan 500 yen, ia memutuskan langsung transfer daring malam ini ('今夜ネットで振り込みます').",
+    "questionAudioUrl": "/audio/listening/n3-12-q.mp3"
+  },
+  {
+    "id": "n3-13",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "すみません、このノートパソコン、昨日から画面が急に暗くなったりついたりするんです。",
+        "furigana": "すみません、こののーとぱそこん、きのうからがめんがきゅうにくらくなったりついたりするんです。",
+        "romaji": "Sumimasen, kono nooto pasokon, kinou kara gamen ga kyuu ni kuraku nattari tsuitari suru n desu.",
+        "meaningId": "Permisi, laptop ini sejak kemarin layarnya tiba-tiba redup lalu menyala lagi.",
+        "audioUrl": "/audio/listening/n3-13-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "お預かりして修理いたしますが、五日ほどかかります。作業中にデータが消える恐れがありますので、バックアップはお済みですか。",
+        "furigana": "おあずかりしてしゅうりいたしますが、いつかほどかかります。さぎょうちゅうにでーたがきえるおそれがありますので、ばっくあっぷはおすみですか。",
+        "romaji": "Oazukari shite shuuri itashimasu ga, itsuka hodo kakarimasu. Sagyoujuu ni deeta ga kieru osore ga arimasu node, bakkuappu wa osumi desu ka?",
+        "meaningId": "Kami akan terima untuk diperbaiki sekitar lima hari. Selama pengerjaan ada risiko data terhapus, apakah sudah dicadangkan?",
+        "audioUrl": "/audio/listening/n3-13-1.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "はい、大切なファイルは全部クラウドに保存してあるので大丈夫です。",
+        "furigana": "はい、たいせつなふぁいるはぜんぶくらうどにほぞんしてあるのでだいじょうぶです。",
+        "romaji": "Hai, taisetsu na fairu wa zenbu kuraudo ni hozon shite aru node daijoubu desu.",
+        "meaningId": "Ya, semua berkas penting sudah tersimpan di cloud jadi tidak masalah.",
+        "audioUrl": "/audio/listening/n3-13-2.mp3"
+      }
+    ],
+    "questionText": "店員は何に気をつけるよう伝えましたか。",
+    "questionFurigana": "てんいんはなににきをつけるようつたえましたか。",
+    "questionRomaji": "Tenin wa nani ni ki wo tsukeru you tsutaemashita ka?",
+    "questionMeaningId": "Hal apa yang diingatkan oleh petugas toko?",
+    "options": [
+      "修理中にデータが消えるかもしれないこと",
+      "修理に一か月以上かかること",
+      "修理代が新品より高くなること",
+      "充電器も一緒に預ける必要があること"
+    ],
+    "optionReadings": [
+      { "furigana": "しゅうりちゅうにでーたがきえるかもしれないこと", "romaji": "shuurichuu ni deeta ga kieru kamoshirenai koto" },
+      { "furigana": "しゅうりにいっかげついじょうかかること", "romaji": "shuuri ni ikkagetsu ijou kakaru koto" },
+      { "furigana": "しゅうりだいがしんぴんよりたかくなること", "romaji": "shuuridai ga shinpin yori takaku naru koto" },
+      { "furigana": "じゅうでんきもいっしょにあずけるひつようがあること", "romaji": "juudenki mo issho ni azukeru hitsuyou ga aru koto" }
+    ],
+    "answerIndex": 0,
+    "explanationId": "Petugas mengingatkan kemungkinan data terhapus saat perbaikan ('作業中にデータが消える恐れがあります') dan menanyakan soal backup.",
+    "questionAudioUrl": "/audio/listening/n3-13-q.mp3"
+  },
+  {
+    "id": "n3-14",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "地域の秋祭り、中村さんは入口の案内係でしたよね。",
+        "furigana": "ちいきのあきまつり、なかむらさんはいりぐちのあんないがかりでしたよね。",
+        "romaji": "Chiiki no akimatsuri, Nakamura-san wa iriguchi no annaigakari deshita yo ne.",
+        "meaningId": "Di festival musim gugur lingkungan nanti, Pak Nakamura petugas penunjuk jalan di pintu masuk, kan?",
+        "audioUrl": "/audio/listening/n3-14-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "最初はそうだったんですが、焼きそばの屋台の人手が足りなくなったそうで、そちらを手伝うことになったんです。",
+        "furigana": "さいしょはそうだったんですが、やきそばのやたいのひとでがたりなくなったそうで、そちらをてつだうことになったんです。",
+        "romaji": "Saisho wa sou datta n desu ga, yakisoba no yatai no hitode ga tarinaku natta sou de, sochira wo tetsudau koto ni natta n desu.",
+        "meaningId": "Awalnya memang begitu, tapi katanya stan yakisoba kekurangan tenaga, jadi saya dialihkan membantu di sana.",
+        "audioUrl": "/audio/listening/n3-14-1.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "そうなんですね。じゃあ当日、焼きそばを買いに行きますね。",
+        "furigana": "そうなんですね。じゃあとうじつ、やきそばをかいにいきますね。",
+        "romaji": "Sou nan desu ne. Jaa toujitsu, yakisoba wo kai ni ikimasu ne.",
+        "meaningId": "Begitu ya. Kalau begitu pas hari H saya datang beli yakisoba ya.",
+        "audioUrl": "/audio/listening/n3-14-2.mp3"
+      }
+    ],
+    "questionText": "男の人はお祭りで何を担当しますか。",
+    "questionFurigana": "おとこのひとはおまつりでなにをたんとうしますか。",
+    "questionRomaji": "Otoko no hito wa omatsuri de nani wo tantou shimasu ka?",
+    "questionMeaningId": "Apa tugas pria itu di festival?",
+    "options": [
+      "入口の案内",
+      "焼きそばの屋台",
+      "会場の掃除",
+      "ステージの司会"
+    ],
+    "optionReadings": [
+      { "furigana": "いりぐちのあんない", "romaji": "iriguchi no annai" },
+      { "furigana": "やきそばのやたい", "romaji": "yakisoba no yatai" },
+      { "furigana": "かいじょうのそうじ", "romaji": "kaijou no souji" },
+      { "furigana": "すてーじのしかい", "romaji": "suteeji no shikai" }
+    ],
+    "answerIndex": 1,
+    "explanationId": "Meski awalnya di pintu masuk, tugasnya berubah membantu stan yakisoba ('焼きそばの屋台').",
+    "questionAudioUrl": "/audio/listening/n3-14-q.mp3"
+  },
+  {
+    "id": "n3-15",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "留学の申し込み書類、全部そろった？締め切りは来週の火曜日だったよね。",
+        "furigana": "りゅうがくのもうしこみしょるい、ぜんぶそろった？しめきりはらいしゅうのかようびだったよね。",
+        "romaji": "Ryuugaku no moushikomi shorui, zenbu sorotta? Shimekiri wa raishuu no kayoubi datta yo ne.",
+        "meaningId": "Dokumen pendaftaran pertukaran pelajar sudah lengkap semua? Tenggatnya hari Selasa depan, kan?",
+        "audioUrl": "/audio/listening/n3-15-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "パスポートのコピーと健康診断書はもう用意できたんだけど、先生の推薦状だけまだ受け取れていないんだ。",
+        "furigana": "ぱすぽーとのこぴーとけんこうしんだんしょはもうよういできたんだけど、せんせいのすいせんじょうだけまだうけとれていないんだ。",
+        "romaji": "Pasupooto no kopii to kenkou shindansho wa mou youi dekita n da kedo, sensei no suisenjou dake mada uketorete inai n da.",
+        "meaningId": "Salinan paspor dan surat keterangan sehat sudah siap, tinggal surat rekomendasi dari dosen saja yang belum kuterima.",
+        "audioUrl": "/audio/listening/n3-15-1.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "午後に研究室へ取りに行くといいよ。事務室は五時に閉まるから気をつけてね。",
+        "furigana": "ごごにけんきゅうしつへとりにいくといいよ。じむしつはごじにしまるからきをつけてね。",
+        "romaji": "Gogo ni kenkyuushitsu e tori ni iku to ii yo. Jimushitsu wa goji ni shimaru kara ki wo tsukete ne.",
+        "meaningId": "Sebaiknya siang ini ambil ke ruang dosen. Kantor administrasi tutup jam lima, hati-hati ya.",
+        "audioUrl": "/audio/listening/n3-15-2.mp3"
+      }
+    ],
+    "questionText": "女の人がまだ用意できていない書類は何ですか。",
+    "questionFurigana": "おんなのひとがまだよういできていないしょるいはなんですか。",
+    "questionRomaji": "Onna no hito ga mada youi dekite inai shorui wa nan desu ka?",
+    "questionMeaningId": "Dokumen apa yang belum disiapkan oleh wanita itu?",
+    "options": [
+      "パスポートのコピー",
+      "健康診断書",
+      "先生の推薦状",
+      "成績証明書"
+    ],
+    "optionReadings": [
+      { "furigana": "ぱすぽーとのこぴー", "romaji": "pasupooto no kopii" },
+      { "furigana": "けんこうしんだんしょ", "romaji": "kenkou shindansho" },
+      { "furigana": "せんせいのすいせんじょう", "romaji": "sensei no suisenjou" },
+      { "furigana": "せいせきしょうめいしょ", "romaji": "seiseki shoumeisho" }
+    ],
+    "answerIndex": 2,
+    "explanationId": "Paspor dan surat sehat sudah siap; satu-satunya dokumen yang belum diterima adalah surat rekomendasi dosen ('先生の推薦状').",
+    "questionAudioUrl": "/audio/listening/n3-15-q.mp3"
+  },
+  {
+    "id": "n3-16",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "すみません、パソコンを使いたいんですが、コンセントがある席は空いていますか。",
+        "furigana": "すみません、ぱそこんをつかいたいんですが、こんせんとがあるせきはあいていますか。",
+        "romaji": "Sumimasen, pasokon wo tsukaitai n desu ga, konsento ga aru seki wa aite imasu ka?",
+        "meaningId": "Permisi, saya ingin memakai laptop, apakah kursi dengan stopkontak masih kosong?",
+        "audioUrl": "/audio/listening/n3-16-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "はい、テーブル席にはございませんが、窓際のカウンター席でしたら全席に付いております。",
+        "furigana": "はい、てーぶるせきにはございませんが、まどぎわのかうんたーせきでしたらぜんせきについております。",
+        "romaji": "Hai, teeburu seki ni wa gozaimasen ga, madogiwa no kauntaa seki deshitara zenseki ni tsuite orimasu.",
+        "meaningId": "Ya, kursi meja tidak punya, tetapi di kursi konter dekat jendela semua tempat dilengkapi stopkontak.",
+        "audioUrl": "/audio/listening/n3-16-1.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "ありがとうございます。じゃあそちらに座ります。アイスコーヒーを一つお願いします。",
+        "furigana": "ありがとうございます。じゃあそちらにすわります。あいすこーひーをひとつおねがいします。",
+        "romaji": "Arigatou gozaimasu. Jaa sochira ni suwarimasu. Aisu koohii wo hitotsu onegaishimasu.",
+        "meaningId": "Terima kasih. Kalau begitu saya duduk di sana. Tolong es kopi satu.",
+        "audioUrl": "/audio/listening/n3-16-2.mp3"
+      }
+    ],
+    "questionText": "女の人はどの席に座りますか。",
+    "questionFurigana": "おんなのひとはどのせきにすわりますか。",
+    "questionRomaji": "Onna no hito wa dono seki ni suwarimasu ka?",
+    "questionMeaningId": "Di kursi mana wanita itu akan duduk?",
+    "options": [
+      "入口近くのテーブル席",
+      "二階のソファ席",
+      "外のテラス席",
+      "窓際のカウンター席"
+    ],
+    "optionReadings": [
+      { "furigana": "いりぐちちかくのてーぶるせき", "romaji": "iriguchi chikaku no teeburu seki" },
+      { "furigana": "にかいのそふぁせき", "romaji": "nikai no sofa seki" },
+      { "furigana": "そとのてらすせき", "romaji": "soto no terasu seki" },
+      { "furigana": "まどぎわのかうんたーせき", "romaji": "madogiwa no kauntaa seki" }
+    ],
+    "answerIndex": 3,
+    "explanationId": "Karena membutuhkan stopkontak untuk laptop, ia memilih kursi konter di pinggir jendela ('窓際のカウンター席').",
+    "questionAudioUrl": "/audio/listening/n3-16-q.mp3"
+  },
+  {
+    "id": "n3-17",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "今月から会社の服装が自由になったけど、明日の取引先との打ち合わせも私服で大丈夫かな。",
+        "furigana": "こんげつからかいしゃのふくそうがじゆうになったけど、あしたのとりひきさきとのうちあわせもしふくでだいじょうぶかな。",
+        "romaji": "Kongetsu kara kaisha no fukusou ga jiyuu ni natta kedo, ashita no torihikisaki to no uchiawase mo shifuku de daijoubu kana.",
+        "meaningId": "Mulai bulan ini pakaian kantor memang bebas, tapi untuk rapat dengan klien besok apakah aman pakai pakaian kasual?",
+        "audioUrl": "/audio/listening/n3-17-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "社内だけなら構わないけれど、外部のお客さんと会うときは今まで通りジャケットとネクタイが必要だそうですよ。",
+        "furigana": "しゃないだけならかまわないけれど、がいぶのおきゃくさんとあうときはいままでどおりじゃけっととねくたいがひつようだそうですよ。",
+        "romaji": "Shanai dake nara kamawanai keredo, gaibu no okyakusan to au toki wa ima made doori jaketto to nekutai ga hitsuyou da sou desu yo.",
+        "meaningId": "Kalau hanya di dalam kantor tidak masalah, tapi saat bertemu klien luar tetap perlu jas dan dasi seperti biasa.",
+        "audioUrl": "/audio/listening/n3-17-1.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "聞いておいてよかったよ。危うくセーターだけで行くところだった。",
+        "furigana": "きいておいてよかったよ。あやうくせーたーだけでいくところだった。",
+        "romaji": "Kiite oite yokatta yo. Ayauku seetaa dake de iku tokoro datta.",
+        "meaningId": "Untung sempat bertanya. Hampir saja aku datang hanya pakai sweter.",
+        "audioUrl": "/audio/listening/n3-17-2.mp3"
+      }
+    ],
+    "questionText": "男の人は明日どんな服装で行きますか。",
+    "questionFurigana": "おとこのひとはあしたどんなふくそうでいきますか。",
+    "questionRomaji": "Otoko no hito wa ashita donna fukusou de ikimasu ka?",
+    "questionMeaningId": "Pakaian seperti apa yang harus dikenakan pria itu besok?",
+    "options": [
+      "ジャケットとネクタイ",
+      "セーターとジーンズ",
+      "シャツだけ",
+      "会社の制服"
+    ],
+    "optionReadings": [
+      { "furigana": "じゃけっととねくたい", "romaji": "jaketto to nekutai" },
+      { "furigana": "せーたーとじーんず", "romaji": "seetaa to jiinzu" },
+      { "furigana": "しゃつだけ", "romaji": "shatsu dake" },
+      { "furigana": "かいしゃのせいふく", "romaji": "kaisha no seifuku" }
+    ],
+    "answerIndex": 0,
+    "explanationId": "Untuk pertemuan dengan klien dari luar kantor, ia tetap harus mengenakan jas dan dasi ('ジャケットとネクタイ').",
+    "questionAudioUrl": "/audio/listening/n3-17-q.mp3"
+  },
+  {
+    "id": "n3-18",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "父の誕生日に何を贈ろうか迷っているんです。本を読むのが好きなんですけど。",
+        "furigana": "ちちのたんじょうびになにをおくろうかまよっているんです。ほんをよむのがすきなんですけど。",
+        "romaji": "Chichi no tanjoubi ni nani wo okurou ka mayotte iru n desu. Hon wo yomu no ga suki nan desu kedo.",
+        "meaningId": "Saya bingung mau memberi hadiah apa untuk ulang tahun ayah. Beliau suka membaca buku.",
+        "audioUrl": "/audio/listening/n3-18-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "それなら、革のしおりか手元を照らす読書ライトなんてどうですか。マグカップはもうたくさん持っていそうですし。",
+        "furigana": "それなら、かわのしおりかてもとをてらすどくしょらいとなんてどうですか。まぐかっぷはもうたくさんもっていそうですし。",
+        "romaji": "Sore nara, kawa no shiori ka temoto wo terasu dokusho raito nante dou desu ka. Magukappu wa mou takusan motte isou desu shi.",
+        "meaningId": "Kalau begitu, bagaimana dengan pembatas buku kulit atau lampu baca? Cangkir kemungkinan sudah punya banyak.",
+        "audioUrl": "/audio/listening/n3-18-1.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "あ、夜寝る前によく本を読んでいるので、ライトにしたらきっと喜びますね。それにします。",
+        "furigana": "あ、よるねるまえによくほんをよんでいるので、らいとにしたらきっとよろこびますね。それにします。",
+        "romaji": "A, yoru neru mae ni yoku hon wo yonde iru node, raito ni shitara kitto yorokobimasu ne. Sore ni shimasu.",
+        "meaningId": "Wah, beliau sering membaca sebelum tidur malam, jadi pasti senang kalau diberi lampu baca. Saya pilih itu saja.",
+        "audioUrl": "/audio/listening/n3-18-2.mp3"
+      }
+    ],
+    "questionText": "女の人はお父さんに何を買うことにしましたか。",
+    "questionFurigana": "おんなのひとはおとうさんになにをかうことにしましたか。",
+    "questionRomaji": "Onna no hito wa otousan ni nani wo kau koto ni shimashita ka?",
+    "questionMeaningId": "Apa yang akhirnya diputuskan wanita itu untuk dibeli bagi ayahnya?",
+    "options": [
+      "革のしおり",
+      "読書用のライト",
+      "マグカップ",
+      "新しい小説"
+    ],
+    "optionReadings": [
+      { "furigana": "かわのしおり", "romaji": "kawa no shiori" },
+      { "furigana": "どくしょようのらいと", "romaji": "dokushoyou no raito" },
+      { "furigana": "まぐかっぷ", "romaji": "magukappu" },
+      { "furigana": "あたらしいしょうせつ", "romaji": "atarashii shousetsu" }
+    ],
+    "answerIndex": 1,
+    "explanationId": "Karena ayahnya sering membaca sebelum tidur, ia memilih lampu baca ('ライトにしたら... それにします').",
+    "questionAudioUrl": "/audio/listening/n3-18-q.mp3"
+  },
+  {
+    "id": "n3-19",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "もしもし、水曜日の午後三時に検診を予約していた鈴木ですが、急に出張が入ってしまいまして、日時を変更できますか。",
+        "furigana": "もしもし、すいようびのごごさんじにけんしんをよやくしていたすずきですが、きゅうにしゅっちょうがはいってしまいまして、にちじをへんこうできますか。",
+        "romaji": "Moshi moshi, suiyoubi no gogo sanji ni kenshin wo yoyaku shite ita Suzuki desu ga, kyuu ni shucchou ga haitte shimaimashite, nichiji wo henkou dekimasu ka?",
+        "meaningId": "Halo, saya Suzuki yang memesan pemeriksaan gigi Rabu jam tiga sore, tapi mendadak ada dinas luar kota, apakah bisa ganti jadwal?",
+        "audioUrl": "/audio/listening/n3-19-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "かしこまりました。今週でしたら木曜日の午前十一時か、金曜日の午後四時が空いております。",
+        "furigana": "かしこまりました。こんしゅうでしたらもくようびのごぜんじゅういちじか、きんようびのごごよじがあいております。",
+        "romaji": "Kashikomarimashita. Konshuu deshitara mokuyoubi no gozen juuichiji ka, kinyoubi no gogo yoji ga aite orimasu.",
+        "meaningId": "Baik. Untuk minggu ini yang kosong hari Kamis jam 11 pagi atau Jumat jam 4 sore.",
+        "audioUrl": "/audio/listening/n3-19-1.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "木曜日の午前はまだ出張中なので、金曜日の四時でお願いします。",
+        "furigana": "もくようびのごぜんはまだしゅっちょうちゅうなので、きんようびのよじでおねがいします。",
+        "romaji": "Mokuyoubi no gozen wa mada shucchouchuu na node, kinyoubi no yoji de onegaishimasu.",
+        "meaningId": "Kamis pagi saya masih dalam perjalanan dinas, jadi tolong hari Jumat jam empat saja.",
+        "audioUrl": "/audio/listening/n3-19-2.mp3"
+      }
+    ],
+    "questionText": "男の人の新しい予約はいつになりましたか。",
+    "questionFurigana": "おとこのひとのあたらしいよやくはいつになりましたか。",
+    "questionRomaji": "Otoko no hito no atarashii yoyaku wa itsu ni narimashita ka?",
+    "questionMeaningId": "Kapan jadwal baru pemeriksaan pria itu?",
+    "options": [
+      "水曜日の午後三時",
+      "木曜日の午前十一時",
+      "金曜日の午後四時",
+      "土曜日の午前十時"
+    ],
+    "optionReadings": [
+      { "furigana": "すいようびのごごさんじ", "romaji": "suiyoubi no gogo sanji" },
+      { "furigana": "もくようびのごぜんじゅういちじ", "romaji": "mokuyoubi no gozen juuichiji" },
+      { "furigana": "きんようびのごごよじ", "romaji": "kinyoubi no gogo yoji" },
+      { "furigana": "どようびのごぜんじゅうじ", "romaji": "doyoubi no gozen juuji" }
+    ],
+    "answerIndex": 2,
+    "explanationId": "Karena Kamis pagi masih dinas luar, ia memilih hari Jumat pukul empat sore ('金曜日の四時').",
+    "questionAudioUrl": "/audio/listening/n3-19-q.mp3"
+  },
+  {
+    "id": "n3-20",
+    "level": "N3",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "ダニエルさん、この半年で日本語を話すのがすごく自然になりましたね。どうやって練習したんですか。",
+        "furigana": "だにえるさん、このはんとしでにほんごをはなすのがすごくしぜんになりましたね。どうやってれんしゅうしたんですか。",
+        "romaji": "Danieru-san, kono hantoshi de Nihongo wo hanasu no ga sugoku shizen ni narimashita ne. Dou yatte renshuu shita n desu ka?",
+        "meaningId": "Daniel, dalam setengah tahun ini cara bicara bahasa Jepangmu jadi alami banget. Bagaimana latihanmu?",
+        "audioUrl": "/audio/listening/n3-20-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "ありがとうございます。毎週、言語交換の会に参加して、日本語三十分と英語三十分を交互に話すようにしているんです。",
+        "furigana": "ありがとうございます。まいしゅう、げんごこうかんのかいにさんかして、にほんごさんじゅっぷんとえいごさんじゅっぷんをこうごにはなすようにしているんです。",
+        "romaji": "Arigatou gozaimasu. Maishuu, gengo koukan no kai ni sanka shite, Nihongo sanjuppun to Eigo sanjuppun wo kougo ni hanasu you ni shite iru n desu.",
+        "meaningId": "Terima kasih. Setiap minggu saya ikut klub pertukaran bahasa, bergantian bicara bahasa Jepang 30 menit dan bahasa Inggris 30 menit.",
+        "audioUrl": "/audio/listening/n3-20-1.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "実際に声に出して会話するのが一番なんですね。間違えても気にせず話せる環境って大事ですよね。",
+        "furigana": "じっさいにこえにだしてかいわするのがいちばんなんですね。まちがえてもきにせずはなせるかんきょうってだいじですよね。",
+        "romaji": "Jissai ni koe ni dashite kaiwa suru no ga ichiban nan desu ne. Machigaete mo ki ni sezu hanaseru kankyou tte daiji desu yo ne.",
+        "meaningId": "Ternyata benar-benar praktik bicara langsung itu paling ampuh ya. Lingkungan yang membuat nyaman berbicara tanpa takut salah memang penting.",
+        "audioUrl": "/audio/listening/n3-20-2.mp3"
+      }
+    ],
+    "questionText": "男の人はどうやって日本語の会話力を伸ばしましたか。",
+    "questionFurigana": "おとこのひとはどうやってにほんごのかいわりょくをのばしましたか。",
+    "questionRomaji": "Otoko no hito wa dou yatte Nihongo no kaiwaryoku wo nobashimashita ka?",
+    "questionMeaningId": "Bagaimana cara pria itu meningkatkan kemampuan percakapan bahasa Jepangnya?",
+    "options": [
+      "日本のドラマを毎日見た",
+      "単語帳を三冊覚えた",
+      "一人で教科書を音読した",
+      "毎週言語交換の会に参加した"
+    ],
+    "optionReadings": [
+      { "furigana": "にほんのどらまをまいにちみた", "romaji": "Nihon no dorama wo mainichi mita" },
+      { "furigana": "たんごちょうをさんさつおぼえた", "romaji": "tangochou wo sansatsu oboeta" },
+      { "furigana": "ひとりできょうかしょをおんどくした", "romaji": "hitori de kyoukasho wo ondoku shita" },
+      { "furigana": "まいしゅうげんごこうかんのかいにさんかした", "romaji": "maishuu gengo koukan no kai ni sanka shita" }
+    ],
+    "answerIndex": 3,
+    "explanationId": "Ia rutin mengikuti klub pertukaran bahasa setiap minggu ('毎週、言語交換の会に参加して') untuk berlatih percakapan langsung.",
+    "questionAudioUrl": "/audio/listening/n3-20-q.mp3"
+  }
+]

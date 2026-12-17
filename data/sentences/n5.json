@@ -1,0 +1,1062 @@
+[
+  {
+    "id": "n5-01",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "日本料理が好きですか。",
+        "furigana": "にほんりょうりがすきですか。",
+        "romaji": "Nihon ryouri ga suki desu ka?",
+        "meaningId": "Apakah kamu suka masakan Jepang?",
+        "audioUrl": "/audio/listening/n5-01-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "はい、とても好きです。特にラーメンが好きです。",
+        "furigana": "はい、とてもすきです。とくにらーめんがすきです。",
+        "romaji": "Hai, totemo suki desu. Toku ni raamen ga suki desu.",
+        "meaningId": "Ya, sangat suka. Khususnya saya suka ramen.",
+        "audioUrl": "/audio/listening/n5-01-1.mp3"
+      }
+    ],
+    "questionText": "男の人は何が一番好きですか。",
+    "questionFurigana": "おとこのひとはなにがいちばんすきですか。",
+    "questionRomaji": "Otoko no hito wa nani ga ichiban suki desu ka?",
+    "questionMeaningId": "Pria itu paling suka makan apa?",
+    "options": [
+      "ラーメン",
+      "寿司",
+      "カレー",
+      "うどん"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "らーめん",
+        "romaji": "raamen"
+      },
+      {
+        "furigana": "すし",
+        "romaji": "sushi"
+      },
+      {
+        "furigana": "かれー",
+        "romaji": "karee"
+      },
+      {
+        "furigana": "うどん",
+        "romaji": "udon"
+      }
+    ],
+    "answerIndex": 0,
+    "explanationId": "Pria tersebut mengatakan '特にラーメンが好きです' (khususnya suka ramen).",
+    "questionAudioUrl": "/audio/listening/n5-01-q.mp3"
+  },
+  {
+    "id": "n5-02",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "すみません、田中先生は学校にいますか。",
+        "furigana": "すみません、たなかせんせいはがっこうにいますか。",
+        "romaji": "Sumimasen, Tanaka-sensei wa gakkou ni imasu ka?",
+        "meaningId": "Permisi, apakah Guru Tanaka ada di sekolah?",
+        "audioUrl": "/audio/listening/n5-02-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "いいえ、今日は病院へ行きましたよ。",
+        "furigana": "いいえ、きょうはびょういんへいきましたよ。",
+        "romaji": "Iie, kyou wa byouin e ikimashita yo.",
+        "meaningId": "Tidak, hari ini beliau pergi ke rumah sakit.",
+        "audioUrl": "/audio/listening/n5-02-1.mp3"
+      }
+    ],
+    "questionText": "田中先生は今どこへ行きましたか。",
+    "questionFurigana": "たなかせんせいはいまどこへいきましたか。",
+    "questionRomaji": "Tanaka-sensei wa ima doko e ikimashita ka?",
+    "questionMeaningId": "Ke mana Guru Tanaka pergi sekarang?",
+    "options": [
+      "学校",
+      "図書館",
+      "病院",
+      "駅"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "がっこう",
+        "romaji": "gakkou"
+      },
+      {
+        "furigana": "としょかん",
+        "romaji": "toshokan"
+      },
+      {
+        "furigana": "びょういん",
+        "romaji": "byouin"
+      },
+      {
+        "furigana": "えき",
+        "romaji": "eki"
+      }
+    ],
+    "answerIndex": 2,
+    "explanationId": "Wanita itu menjawab '今日は病院へ行きました' (hari ini pergi ke rumah sakit).",
+    "questionAudioUrl": "/audio/listening/n5-02-q.mp3"
+  },
+  {
+    "id": "n5-03",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "毎日何時に起きますか。",
+        "furigana": "まいにちなんじにおきますか。",
+        "romaji": "Mainichi nanji ni okimasu ka?",
+        "meaningId": "Setiap hari kamu bangun jam berapa?",
+        "audioUrl": "/audio/listening/n5-03-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "いつも六時半に起きます。",
+        "furigana": "いつもろくじはんにおきます。",
+        "romaji": "Itsumo rokujihan ni okimasu.",
+        "meaningId": "Saya selalu bangun pukul 6.30.",
+        "audioUrl": "/audio/listening/n5-03-1.mp3"
+      }
+    ],
+    "questionText": "男の人は何時に起きますか。",
+    "questionFurigana": "おとこのひとはなんじにおきますか。",
+    "questionRomaji": "Otoko no hito wa nanji ni okimasu ka?",
+    "questionMeaningId": "Pria itu bangun jam berapa?",
+    "options": [
+      "六時",
+      "六時半",
+      "七時",
+      "七時半"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "ろくじ",
+        "romaji": "rokuji"
+      },
+      {
+        "furigana": "ろくじはん",
+        "romaji": "rokujihan"
+      },
+      {
+        "furigana": "しちじ",
+        "romaji": "shichiji"
+      },
+      {
+        "furigana": "しちじはん",
+        "romaji": "shichijihan"
+      }
+    ],
+    "answerIndex": 1,
+    "explanationId": "Pria itu berkata 'いつも六時半に起きます' (selalu bangun jam 6.30).",
+    "questionAudioUrl": "/audio/listening/n5-03-q.mp3"
+  },
+  {
+    "id": "n5-04",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "すみません、このりんごはいくらですか。",
+        "furigana": "すみません、このりんごはいくらですか。",
+        "romaji": "Sumimasen, kono ringo wa ikura desu ka?",
+        "meaningId": "Permisi, apel ini harganya berapa?",
+        "audioUrl": "/audio/listening/n5-04-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "一つ二百円です。三つで五百円ですよ。",
+        "furigana": "ひとつにひゃくえんです。みっつでごひゃくえんですよ。",
+        "romaji": "Hitotsu nihyaku-en desu. Mittsu de gohyaku-en desu yo.",
+        "meaningId": "Satu buah 200 yen. Kalau tiga buah 500 yen.",
+        "audioUrl": "/audio/listening/n5-04-1.mp3"
+      }
+    ],
+    "questionText": "りんごを三つ買うといくらですか。",
+    "questionFurigana": "りんごをみっつかうといくらですか。",
+    "questionRomaji": "Ringo wo mittsu kau to ikura desu ka?",
+    "questionMeaningId": "Berapa harga jika membeli tiga apel?",
+    "options": [
+      "二百円",
+      "四百円",
+      "五百円",
+      "六百円"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "にひゃくえん",
+        "romaji": "nihyaku-en"
+      },
+      {
+        "furigana": "よんひゃくえん",
+        "romaji": "yonhyaku-en"
+      },
+      {
+        "furigana": "ごひゃくえん",
+        "romaji": "gohyaku-en"
+      },
+      {
+        "furigana": "ろっぴゃくえん",
+        "romaji": "roppyaku-en"
+      }
+    ],
+    "answerIndex": 2,
+    "explanationId": "Penjual mengatakan '三つで五百円ですよ' (tiga buah seharga 500 yen).",
+    "questionAudioUrl": "/audio/listening/n5-04-q.mp3"
+  },
+  {
+    "id": "n5-05",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "明日の天気はどうですか。",
+        "furigana": "あしたのてんきはどうですか。",
+        "romaji": "Ashita no tenki wa dou desu ka?",
+        "meaningId": "Bagaimana cuaca besok?",
+        "audioUrl": "/audio/listening/n5-05-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "午前は晴れですが、午後は雨が降りますよ。",
+        "furigana": "ごぜんははれですが、ごごはあめがふりますよ。",
+        "romaji": "Gozen wa hare desu ga, gogo wa ame ga furimasu yo.",
+        "meaningId": "Pagi cerah, tetapi sore akan turun hujan.",
+        "audioUrl": "/audio/listening/n5-05-1.mp3"
+      }
+    ],
+    "questionText": "明日の午後の天気はどうですか。",
+    "questionFurigana": "あしたのごごのてんきはどうですか。",
+    "questionRomaji": "Ashita no gogo no tenki wa dou desu ka?",
+    "questionMeaningId": "Bagaimana cuaca besok sore?",
+    "options": [
+      "晴れ",
+      "曇り",
+      "雪",
+      "雨"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "はれ",
+        "romaji": "hare"
+      },
+      {
+        "furigana": "くもり",
+        "romaji": "kumori"
+      },
+      {
+        "furigana": "ゆき",
+        "romaji": "yuki"
+      },
+      {
+        "furigana": "あめ",
+        "romaji": "ame"
+      }
+    ],
+    "answerIndex": 3,
+    "explanationId": "Disebutkan '午後は雨が降ります' (sore hari akan turun hujan).",
+    "questionAudioUrl": "/audio/listening/n5-05-q.mp3"
+  },
+  {
+    "id": "n5-06",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "学校までどうやって行きますか。",
+        "furigana": "がっこうまでどうやっていきますか。",
+        "romaji": "Gakkou made dou yatte ikimasu ka?",
+        "meaningId": "Bagaimana kamu pergi ke sekolah?",
+        "audioUrl": "/audio/listening/n5-06-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "いつも自転車で行きます。十分ぐらいかかります。",
+        "furigana": "いつもじてんしゃでいきます。じゅっぷんぐらいかかります。",
+        "romaji": "Itsumo jitensha de ikimasu. Juppun gurai kakarimasu.",
+        "meaningId": "Selalu naik sepeda. Memakan waktu sekitar 10 menit.",
+        "audioUrl": "/audio/listening/n5-06-1.mp3"
+      }
+    ],
+    "questionText": "女の人は何で学校へ行きますか。",
+    "questionFurigana": "おんなのひとはなんでがっこうへいきますか。",
+    "questionRomaji": "Onna no hito wa nan de gakkou e ikimasu ka?",
+    "questionMeaningId": "Wanita itu pergi ke sekolah naik apa?",
+    "options": [
+      "バス",
+      "電車",
+      "自転車",
+      "車"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "ばす",
+        "romaji": "basu"
+      },
+      {
+        "furigana": "でんしゃ",
+        "romaji": "densha"
+      },
+      {
+        "furigana": "じてんしゃ",
+        "romaji": "jitensha"
+      },
+      {
+        "furigana": "くるま",
+        "romaji": "kuruma"
+      }
+    ],
+    "answerIndex": 2,
+    "explanationId": "Wanita itu berkata 'いつも自転車で行きます' (selalu pergi naik sepeda).",
+    "questionAudioUrl": "/audio/listening/n5-06-q.mp3"
+  },
+  {
+    "id": "n5-07",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "週末に何をしますか。",
+        "furigana": "しゅうまつになにをしますか。",
+        "romaji": "Shuumatsu ni nani wo shimasu ka?",
+        "meaningId": "Akhir pekan kamu mau melakukan apa?",
+        "audioUrl": "/audio/listening/n5-07-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "友達と映画を見に行きます。",
+        "furigana": "ともだちとえいがをみにいきます。",
+        "romaji": "Tomodachi to eiga wo mi ni ikimasu.",
+        "meaningId": "Saya mau pergi menonton film bersama teman.",
+        "audioUrl": "/audio/listening/n5-07-1.mp3"
+      }
+    ],
+    "questionText": "男の人は週末に何をしますか。",
+    "questionFurigana": "おとこのひとはしゅうまつになにをしますか。",
+    "questionRomaji": "Otoko no hito wa shuumatsu ni nani wo shimasu ka?",
+    "questionMeaningId": "Apa rencana pria itu di akhir pekan?",
+    "options": [
+      "映画を見る",
+      "買い物をする",
+      "本を読む",
+      "山に登る"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "えいがをみる",
+        "romaji": "eiga wo miru"
+      },
+      {
+        "furigana": "かいものをする",
+        "romaji": "kaimono wo suru"
+      },
+      {
+        "furigana": "ほんをよむ",
+        "romaji": "hon wo yomu"
+      },
+      {
+        "furigana": "やまにのぼる",
+        "romaji": "yama ni noboru"
+      }
+    ],
+    "answerIndex": 0,
+    "explanationId": "Pria itu berkata '友達と映画を見に行きます' (pergi menonton film bersama teman).",
+    "questionAudioUrl": "/audio/listening/n5-07-q.mp3"
+  },
+  {
+    "id": "n5-08",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "飲み物は何がいいですか。コーヒーとお茶がありますよ。",
+        "furigana": "のみものはなにがいいですか。こーひーとおちゃがありますよ。",
+        "romaji": "Nomimono wa nani ga ii desu ka? Koohii to ocha ga arimasu yo.",
+        "meaningId": "Mau minum apa? Ada kopi dan teh.",
+        "audioUrl": "/audio/listening/n5-08-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "じゃあ、冷たいお茶をお願いします。",
+        "furigana": "じゃあ、つめたいおちゃをおねがいします。",
+        "romaji": "Jaa, tsumetai ocha wo onegaishimasu.",
+        "meaningId": "Kalau begitu, saya minta teh dingin.",
+        "audioUrl": "/audio/listening/n5-08-1.mp3"
+      }
+    ],
+    "questionText": "女の人は何を飲みますか。",
+    "questionFurigana": "おんなのひとはなにをのみますか。",
+    "questionRomaji": "Onna no hito wa nani wo nomimasu ka?",
+    "questionMeaningId": "Wanita itu ingin minum apa?",
+    "options": [
+      "熱いコーヒー",
+      "冷たいお茶",
+      "牛乳",
+      "ジュース"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "あついこーひー",
+        "romaji": "atsui koohii"
+      },
+      {
+        "furigana": "つめたいおちゃ",
+        "romaji": "tsumetai ocha"
+      },
+      {
+        "furigana": "ぎゅうにゅう",
+        "romaji": "gyuunyuu"
+      },
+      {
+        "furigana": "じゅーす",
+        "romaji": "juusu"
+      }
+    ],
+    "answerIndex": 1,
+    "explanationId": "Wanita itu memesan '冷たいお茶' (teh dingin).",
+    "questionAudioUrl": "/audio/listening/n5-08-q.mp3"
+  },
+  {
+    "id": "n5-09",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "山田さんの誕生日はいつですか。",
+        "furigana": "やまださんのたんじょうびはいつですか。",
+        "romaji": "Yamada-san no tanjoubi wa itsu desu ka?",
+        "meaningId": "Kapan ulang tahun Yamada?",
+        "audioUrl": "/audio/listening/n5-09-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "八月十日です。来週の月曜日ですよ。",
+        "furigana": "はちがつとおかです。らいしゅうのげつようびですよ。",
+        "romaji": "Hachigatsu tooka desu. Raishuu no getsuyoubi desu yo.",
+        "meaningId": "Tanggal 10 Agustus. Hari Senin minggu depan.",
+        "audioUrl": "/audio/listening/n5-09-1.mp3"
+      }
+    ],
+    "questionText": "山田さんの誕生日はいつですか。",
+    "questionFurigana": "やまださんのたんじょうびはいつですか。",
+    "questionRomaji": "Yamada-san no tanjoubi wa itsu desu ka?",
+    "questionMeaningId": "Kapan ulang tahun Yamada?",
+    "options": [
+      "七月十日",
+      "八月四日",
+      "八月十日",
+      "九月十日"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "しちがつとおか",
+        "romaji": "shichigatsu tooka"
+      },
+      {
+        "furigana": "はちがつよっか",
+        "romaji": "hachigatsu yokka"
+      },
+      {
+        "furigana": "はちがつとおか",
+        "romaji": "hachigatsu tooka"
+      },
+      {
+        "furigana": "くがつとおか",
+        "romaji": "kugatsu tooka"
+      }
+    ],
+    "answerIndex": 2,
+    "explanationId": "Disebutkan langsung '八月十日です' (tanggal 10 Agustus).",
+    "questionAudioUrl": "/audio/listening/n5-09-q.mp3"
+  },
+  {
+    "id": "n5-10",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "かばんの中に何がありますか。",
+        "furigana": "かばんのなかになにがありますか。",
+        "romaji": "Kaban no naka ni nani ga arimasu ka?",
+        "meaningId": "Ada apa di dalam tasmu?",
+        "audioUrl": "/audio/listening/n5-10-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "本が二冊と、ペンが三本あります。",
+        "furigana": "ほんがにさつと、ぺんがさんぼんあります。",
+        "romaji": "Hon ga nisatsu to, pen ga sanbon arimasu.",
+        "meaningId": "Ada dua buku dan tiga pulpen.",
+        "audioUrl": "/audio/listening/n5-10-1.mp3"
+      }
+    ],
+    "questionText": "かばんの中に本が何冊ありますか。",
+    "questionFurigana": "かばんのなかにほんがなんさつありますか。",
+    "questionRomaji": "Kaban no naka ni hon ga nansatsu arimasu ka?",
+    "questionMeaningId": "Ada berapa buku di dalam tas?",
+    "options": [
+      "一冊",
+      "二冊",
+      "三冊",
+      "四冊"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "いっさつ",
+        "romaji": "issatsu"
+      },
+      {
+        "furigana": "にさつ",
+        "romaji": "nisatsu"
+      },
+      {
+        "furigana": "さんさつ",
+        "romaji": "sansatsu"
+      },
+      {
+        "furigana": "よんさつ",
+        "romaji": "yonsatsu"
+      }
+    ],
+    "answerIndex": 1,
+    "explanationId": "Wanita itu berkata '本が二冊' (ada dua buku), sedangkan pulpen ada tiga.",
+    "questionAudioUrl": "/audio/listening/n5-10-q.mp3"
+  },
+  {
+    "id": "n5-11",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "ご家族は何人ですか。",
+        "furigana": "ごかぞくはなんにんですか。",
+        "romaji": "Go-kazoku wa nannin desu ka?",
+        "meaningId": "Keluargamu ada berapa orang?",
+        "audioUrl": "/audio/listening/n5-11-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "父と母と姉と私、四人です。",
+        "furigana": "ちちとははとあねとわたし、よにんです。",
+        "romaji": "Chichi to haha to ane to watashi, yonin desu.",
+        "meaningId": "Ayah, ibu, kakak perempuan, dan saya, empat orang.",
+        "audioUrl": "/audio/listening/n5-11-1.mp3"
+      }
+    ],
+    "questionText": "男の人の家族は何人ですか。",
+    "questionFurigana": "おとこのひとのかぞくはなんにんですか。",
+    "questionRomaji": "Otoko no hito no kazoku wa nannin desu ka?",
+    "questionMeaningId": "Berapa jumlah anggota keluarga pria itu?",
+    "options": [
+      "三人",
+      "四人",
+      "五人",
+      "六人"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "さんにん",
+        "romaji": "sannin"
+      },
+      {
+        "furigana": "よにん",
+        "romaji": "yonin"
+      },
+      {
+        "furigana": "ごにん",
+        "romaji": "gonin"
+      },
+      {
+        "furigana": "ろくにん",
+        "romaji": "rokunin"
+      }
+    ],
+    "answerIndex": 1,
+    "explanationId": "Pria itu menyebutkan '四人です' (empat orang: ayah, ibu, kakak perempuan, saya).",
+    "questionAudioUrl": "/audio/listening/n5-11-q.mp3"
+  },
+  {
+    "id": "n5-12",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "すみません、郵便局はどこですか。",
+        "furigana": "すみません、ゆうびんきょくはどこですか。",
+        "romaji": "Sumimasen, yuubinkyoku wa doko desu ka?",
+        "meaningId": "Permisi, kantor pos di mana ya?",
+        "audioUrl": "/audio/listening/n5-12-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "銀行の隣ですよ。まっすぐ行って右にあります。",
+        "furigana": "ぎんこうのとなりですよ。まっすぐいってみぎにあります。",
+        "romaji": "Ginkou no tonari desu yo. Massugu itte migi ni arimasu.",
+        "meaningId": "Di sebelah bank. Jalan lurus lalu ada di kanan.",
+        "audioUrl": "/audio/listening/n5-12-1.mp3"
+      }
+    ],
+    "questionText": "郵便局はどこにありますか。",
+    "questionFurigana": "ゆうびんきょくはどこにありますか。",
+    "questionRomaji": "Yuubinkyoku wa doko ni arimasu ka?",
+    "questionMeaningId": "Di mana letak kantor pos?",
+    "options": [
+      "銀行の隣",
+      "駅の前",
+      "学校の中",
+      "公園の後ろ"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "ぎんこうのとなり",
+        "romaji": "ginkou no tonari"
+      },
+      {
+        "furigana": "えきのまえ",
+        "romaji": "eki no mae"
+      },
+      {
+        "furigana": "がっこうのなか",
+        "romaji": "gakkou no naka"
+      },
+      {
+        "furigana": "こうえんのうしろ",
+        "romaji": "kouen no ushiro"
+      }
+    ],
+    "answerIndex": 0,
+    "explanationId": "Wanita itu menjawab '銀行の隣ですよ' (di sebelah bank).",
+    "questionAudioUrl": "/audio/listening/n5-12-q.mp3"
+  },
+  {
+    "id": "n5-13",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "どの季節が一番好きですか。",
+        "furigana": "どのきせつがいちばんすきですか。",
+        "romaji": "Dono kisetsu ga ichiban suki desu ka?",
+        "meaningId": "Musim apa yang paling kamu suka?",
+        "audioUrl": "/audio/listening/n5-13-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "春が好きです。桜がとてもきれいですから。",
+        "furigana": "はるがすきです。さくらがとてもきれいですから。",
+        "romaji": "Haru ga suki desu. Sakura ga totemo kirei desu kara.",
+        "meaningId": "Saya suka musim semi. Karena bunga sakura sangat indah.",
+        "audioUrl": "/audio/listening/n5-13-1.mp3"
+      }
+    ],
+    "questionText": "男の人はどの季節が好きですか。",
+    "questionFurigana": "おとこのひとはどのきせつがすきですか。",
+    "questionRomaji": "Otoko no hito wa dono kisetsu ga suki desu ka?",
+    "questionMeaningId": "Musim apa yang disukai pria itu?",
+    "options": [
+      "春",
+      "夏",
+      "秋",
+      "冬"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "はる",
+        "romaji": "haru"
+      },
+      {
+        "furigana": "なつ",
+        "romaji": "natsu"
+      },
+      {
+        "furigana": "あき",
+        "romaji": "aki"
+      },
+      {
+        "furigana": "ふゆ",
+        "romaji": "fuyu"
+      }
+    ],
+    "answerIndex": 0,
+    "explanationId": "Pria itu menjawab '春が好きです' (suka musim semi).",
+    "questionAudioUrl": "/audio/listening/n5-13-q.mp3"
+  },
+  {
+    "id": "n5-14",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "昨日、図書館で勉強しましたか。",
+        "furigana": "きのう、としょかんでべんきょうしましたか。",
+        "romaji": "Kinou, toshokan de benkyou shimashita ka?",
+        "meaningId": "Kemarin kamu belajar di perpustakaan?",
+        "audioUrl": "/audio/listening/n5-14-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "いいえ、昨日は頭が痛かったので、家で休みました。",
+        "furigana": "いいえ、きのうはあたまがいたかったので、いえでやすみました。",
+        "romaji": "Iie, kinou wa atama ga itakatta node, ie de yasumimashita.",
+        "meaningId": "Tidak, kemarin kepala saya sakit jadi saya istirahat di rumah.",
+        "audioUrl": "/audio/listening/n5-14-1.mp3"
+      }
+    ],
+    "questionText": "女の人は昨日何をしましたか。",
+    "questionFurigana": "おんなのひとはきのうなにをしましたか。",
+    "questionRomaji": "Onna no hito wa kinou nani wo shimashita ka?",
+    "questionMeaningId": "Apa yang dilakukan wanita itu kemarin?",
+    "options": [
+      "図書館で勉強した",
+      "病院へ行った",
+      "家で休んだ",
+      "友達と遊んだ"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "としょかんでべんきょうした",
+        "romaji": "toshokan de benkyou shita"
+      },
+      {
+        "furigana": "びょういんへいった",
+        "romaji": "byouin e itta"
+      },
+      {
+        "furigana": "いえでやすんだ",
+        "romaji": "ie de yasunda"
+      },
+      {
+        "furigana": "ともだちとあそんだ",
+        "romaji": "tomodachi to asonda"
+      }
+    ],
+    "answerIndex": 2,
+    "explanationId": "Ia berkata '家で休みました' (beristirahat di rumah).",
+    "questionAudioUrl": "/audio/listening/n5-14-q.mp3"
+  },
+  {
+    "id": "n5-15",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "その新しい靴、とてもかっこいいですね。",
+        "furigana": "そのあたらしいくつ、とてもかっこいいですね。",
+        "romaji": "Sono atarashii kutsu, totemo kakkoii desu ne.",
+        "meaningId": "Sepatu barumu keren sekali ya.",
+        "audioUrl": "/audio/listening/n5-15-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "ありがとう。先週デパートで買いました。白い靴が欲しかったんです。",
+        "furigana": "ありがとう。せんしゅうでぱーとでかいました。しろいくつがほしかったんです。",
+        "romaji": "Arigatou. Senshuu depaato de kaimashita. Shiroi kutsu ga hoshikatta ndesu.",
+        "meaningId": "Terima kasih. Minggu lalu beli di department store. Saya memang ingin sepatu putih.",
+        "audioUrl": "/audio/listening/n5-15-1.mp3"
+      }
+    ],
+    "questionText": "男の人の新しい靴は何色ですか。",
+    "questionFurigana": "おとこのひとのあたらしいくつはなにいろですか。",
+    "questionRomaji": "Otoko no hito no atarashii kutsu wa naniiro desu ka?",
+    "questionMeaningId": "Apa warna sepatu baru pria itu?",
+    "options": [
+      "黒",
+      "白",
+      "赤",
+      "青"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "くろ",
+        "romaji": "kuro"
+      },
+      {
+        "furigana": "しろ",
+        "romaji": "shiro"
+      },
+      {
+        "furigana": "あか",
+        "romaji": "aka"
+      },
+      {
+        "furigana": "あお",
+        "romaji": "ao"
+      }
+    ],
+    "answerIndex": 1,
+    "explanationId": "Pria itu berkata '白い靴が欲しかったんです' (ingin sepatu putih).",
+    "questionAudioUrl": "/audio/listening/n5-15-q.mp3"
+  },
+  {
+    "id": "n5-16",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "すみません、今の時間は何時ですか。",
+        "furigana": "すみません、いまのじかんはなんじですか。",
+        "romaji": "Sumimasen, ima no jikan wa nanji desu ka?",
+        "meaningId": "Permisi, sekarang jam berapa?",
+        "audioUrl": "/audio/listening/n5-16-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "三時十五分です。会議は四時からですよね。",
+        "furigana": "さんじじゅうごふんです。かいぎはよじからですよね。",
+        "romaji": "Sanji juugofun desu. Kaigi wa yoji kara desu yo ne.",
+        "meaningId": "Jam 3.15. Rapatnya mulai jam 4, kan?",
+        "audioUrl": "/audio/listening/n5-16-1.mp3"
+      }
+    ],
+    "questionText": "会議は何時からですか。",
+    "questionFurigana": "かいぎはなんじからですか。",
+    "questionRomaji": "Kaigi wa nanji kara desu ka?",
+    "questionMeaningId": "Rapat dimulai jam berapa?",
+    "options": [
+      "三時",
+      "三時十五分",
+      "三時半",
+      "四時"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "さんじ",
+        "romaji": "sanji"
+      },
+      {
+        "furigana": "さんじじゅうごふん",
+        "romaji": "sanji juugofun"
+      },
+      {
+        "furigana": "さんじはん",
+        "romaji": "sanjihan"
+      },
+      {
+        "furigana": "よじ",
+        "romaji": "yoji"
+      }
+    ],
+    "answerIndex": 3,
+    "explanationId": "Sekarang jam 3.15, sedangkan '会議は四時から' (rapat mulai jam 4).",
+    "questionAudioUrl": "/audio/listening/n5-16-q.mp3"
+  },
+  {
+    "id": "n5-17",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "ペットを飼っていますか。",
+        "furigana": "ぺっとをかっていますか。",
+        "romaji": "Petto wo katte imasu ka?",
+        "meaningId": "Apakah kamu memelihara hewan peliharaan?",
+        "audioUrl": "/audio/listening/n5-17-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "はい、猫を二匹飼っています。とても可愛いですよ。",
+        "furigana": "はい、ねこをにひきかっています。とてもかわいいですよ。",
+        "romaji": "Hai, neko wo nihiki katte imasu. Totemo kawaii desu yo.",
+        "meaningId": "Ya, saya memelihara dua ekor kucing. Sangat lucu lho.",
+        "audioUrl": "/audio/listening/n5-17-1.mp3"
+      }
+    ],
+    "questionText": "男の人はどんなペットを飼っていますか。",
+    "questionFurigana": "おとこのひとはどんなぺっとをかっていますか。",
+    "questionRomaji": "Otoko no hito wa donna petto wo katte imasu ka?",
+    "questionMeaningId": "Hewan peliharaan apa yang dipelihara pria itu?",
+    "options": [
+      "犬",
+      "猫",
+      "鳥",
+      "魚"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "いぬ",
+        "romaji": "inu"
+      },
+      {
+        "furigana": "ねこ",
+        "romaji": "neko"
+      },
+      {
+        "furigana": "とり",
+        "romaji": "tori"
+      },
+      {
+        "furigana": "さかな",
+        "romaji": "sakana"
+      }
+    ],
+    "answerIndex": 1,
+    "explanationId": "Pria itu berkata '猫を二匹飼っています' (memelihara dua ekor kucing).",
+    "questionAudioUrl": "/audio/listening/n5-17-q.mp3"
+  },
+  {
+    "id": "n5-18",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "日本語の勉強はどうですか。",
+        "furigana": "にほんごのべんきょうはどうですか。",
+        "romaji": "Nihongo no benkyou wa dou desu ka?",
+        "meaningId": "Bagaimana belajar bahasa Jepangmu?",
+        "audioUrl": "/audio/listening/n5-18-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "漢字は少し難しいですが、とても楽しいです。",
+        "furigana": "かんじはすこしむずかしいですが、とてもたのしいです。",
+        "romaji": "Kanji wa sukoshi muzukashii desu ga, totemo tanoshii desu.",
+        "meaningId": "Kanji agak sulit, tapi sangat menyenangkan.",
+        "audioUrl": "/audio/listening/n5-18-1.mp3"
+      }
+    ],
+    "questionText": "女の人は漢字についてどう思っていますか。",
+    "questionFurigana": "おんなのひとはかんじについてどうおもっていますか。",
+    "questionRomaji": "Onna no hito wa kanji ni tsuite dou omotte imasu ka?",
+    "questionMeaningId": "Apa pendapat wanita itu tentang Kanji?",
+    "options": [
+      "とても簡単だ",
+      "少し難しい",
+      "つまらない",
+      "全然わからない"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "とてもかんたんだ",
+        "romaji": "totemo kantan da"
+      },
+      {
+        "furigana": "すこしむずかしい",
+        "romaji": "sukoshi muzukashii"
+      },
+      {
+        "furigana": "つまらない",
+        "romaji": "tsumaranai"
+      },
+      {
+        "furigana": "ぜんぜんわからない",
+        "romaji": "zenzen wakaranai"
+      }
+    ],
+    "answerIndex": 1,
+    "explanationId": "Wanita itu mengatakan '漢字は少し難しいですが' (Kanji sedikit sulit, namun menyenangkan).",
+    "questionAudioUrl": "/audio/listening/n5-18-q.mp3"
+  },
+  {
+    "id": "n5-19",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "female",
+        "text": "昼ご飯はどこで食べますか。",
+        "furigana": "ひるごはんはどこでたべますか。",
+        "romaji": "Hirugohan wa doko de tabemasu ka?",
+        "meaningId": "Kamu makan siang di mana?",
+        "audioUrl": "/audio/listening/n5-19-0.mp3"
+      },
+      {
+        "speaker": "male",
+        "text": "いつも会社の食堂で食べます。安くて美味しいですから。",
+        "furigana": "いつもかいしゃのしょくどうでたべます。やすくておいしいですから。",
+        "romaji": "Itsumo kaisha no shokudou de tabemasu. Yasukute oishii desu kara.",
+        "meaningId": "Selalu makan di kantin kantor. Karena murah dan enak.",
+        "audioUrl": "/audio/listening/n5-19-1.mp3"
+      }
+    ],
+    "questionText": "男の人はいつもどこで昼ご飯を食べますか。",
+    "questionFurigana": "おとこのひとはいつもどこでひるごはんをたべますか。",
+    "questionRomaji": "Otoko no hito wa itsumo doko de hirugohan wo tabemasu ka?",
+    "questionMeaningId": "Di mana pria itu biasa makan siang?",
+    "options": [
+      "レストラン",
+      "コンビニ",
+      "会社の食堂",
+      "自分の家"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "れすとらん",
+        "romaji": "resutoran"
+      },
+      {
+        "furigana": "こんびに",
+        "romaji": "konbini"
+      },
+      {
+        "furigana": "かいしゃのしょくどう",
+        "romaji": "kaisha no shokudou"
+      },
+      {
+        "furigana": "じぶんのいえ",
+        "romaji": "jibun no ie"
+      }
+    ],
+    "answerIndex": 2,
+    "explanationId": "Pria itu berkata 'いつも会社の食堂で食べます' (selalu makan di kantin kantor).",
+    "questionAudioUrl": "/audio/listening/n5-19-q.mp3"
+  },
+  {
+    "id": "n5-20",
+    "level": "N5",
+    "dialogue": [
+      {
+        "speaker": "male",
+        "text": "今晩、一緒に晩ご飯を食べませんか。",
+        "furigana": "こんばん、いっしょにばんごはんをたべませんか。",
+        "romaji": "Konban, issho ni bangohan wo tabemasen ka?",
+        "meaningId": "Malam ini mau makan malam bersama?",
+        "audioUrl": "/audio/listening/n5-20-0.mp3"
+      },
+      {
+        "speaker": "female",
+        "text": "いいですね！七時に駅の前で会いましょう。",
+        "furigana": "いいですね！しちじにえきのまえであいましょう。",
+        "romaji": "Ii desu ne! Shichiji ni eki no mae de aimashou.",
+        "meaningId": "Bagus tuh! Mari ketemu jam 7 di depan stasiun.",
+        "audioUrl": "/audio/listening/n5-20-1.mp3"
+      }
+    ],
+    "questionText": "二人はどこで会いますか。",
+    "questionFurigana": "ふたりはどこであいますか。",
+    "questionRomaji": "Futari wa doko de aimasu ka?",
+    "questionMeaningId": "Di mana mereka berdua akan bertemu?",
+    "options": [
+      "駅の前",
+      "レストランの中",
+      "会社の前",
+      "公園の前"
+    ],
+    "optionReadings": [
+      {
+        "furigana": "えきのまえ",
+        "romaji": "eki no mae"
+      },
+      {
+        "furigana": "れすとらんのなか",
+        "romaji": "resutoran no naka"
+      },
+      {
+        "furigana": "かいしゃのまえ",
+        "romaji": "kaisha no mae"
+      },
+      {
+        "furigana": "こうえんのまえ",
+        "romaji": "kouen no mae"
+      }
+    ],
+    "answerIndex": 0,
+    "explanationId": "Wanita itu mengusulkan '七時に駅の前で会いましょう' (bertemu di depan stasiun jam 7).",
+    "questionAudioUrl": "/audio/listening/n5-20-q.mp3"
+  }
+]
